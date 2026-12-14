@@ -22,7 +22,7 @@ I have dedicated logic in the code just for handling `NaN` (missing or not-a-num
 
 👩🏾‍💻 Looking Up a 10-K via URL
 
-If you look up the 10-K filing directly via its URL:
+If you look up the 10-K filing directly via its URL, you will see it's there, just not under the title where the document has Gross Profit :
 
 <img width="1562" height="152" alt="FAA7DBD6-78BC-4D1E-9DEE-FC6C554E7136_4_5005_c" src="https://github.com/user-attachments/assets/6c189aa4-eaf4-4f94-993c-7f6689ab1d61" />
 
